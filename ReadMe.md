@@ -1,5 +1,4 @@
-# 💫 About Me:
- I’m currently working on AI/ML research projects, computer vision, and AI-powered applications.<br> I’m looking to collaborate on AI/ML, GenAI, RAG, AI Agents, and open-source projects.<br> I’m looking for help with advanced computer vision, adversarial ML, and scalable AI systems.<br> I’m currently learning Machine Learning, Deep Learning, GenAI, RAG, AI Agents, LangGraph, MCP & LLMOps.<br> Ask me about C++, DSA, Python, ML, Computer Vision, RAG, and AI Agents.<br> Fun fact: I solve DSA problems, build AI systems, and edit videos in my free time.
+
 
 
 ## 🌐 Socials:
