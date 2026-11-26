@@ -8,8 +8,6 @@ I’m a computer science student interested in applied machine learning, compute
 | [News Eagle Live](https://github.com/Parikshat-118/newseaglelive) | A Python Telegram bot and a PHP news site that share a MySQL database. |
 | [CataShield](https://github.com/Parikshat-118/CataShield) | A team research project measuring how image perturbations affect surgical instrument segmentation. |
 | [PRAMANA](https://github.com/End-2007/PRAMANA) | A Smart India Hackathon project exploring how to evaluate a delivered computer-vision model. The demo walks through two assessment cases. |
-| Repository | About description |
-|---|---|
 | [Parikshat-118](https://github.com/Parikshat-118/Parikshat-118) | Parikshat Singh’s GitHub profile, selected software projects, and research interests. |
 | [RGB-Image-Processing-basic-python-code](https://github.com/Parikshat-118/RGB-Image-Processing-basic-python-code) | NumPy notebook and Python script demonstrating RGB channel manipulation, brightness, contrast, and inversion with before-and-after images. |
 
